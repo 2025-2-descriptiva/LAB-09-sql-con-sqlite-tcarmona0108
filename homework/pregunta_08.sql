@@ -41,3 +41,8 @@
 --
 --  >>> Escriba su codigo a partir de este punto <<<
 --
+
+SELECT STRFTIME('%Y', c23) AS "strftime('%Y', c23)", round(AVG(c21),6) AS "avg(c21)"
+FROM tbl2
+GROUP BY STRFTIME('%Y', c23)
+ORDER BY STRFTIME('%Y', c23);
